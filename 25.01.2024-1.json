@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Ramirez",
+    "age": 9,
+    "address": {
+        "street": "Jocelyn Forest",
+        "city": "West Joshuaborough",
+        "state": "Connecticut",
+        "zip": "08548"
+    },
+    "contact": {
+        "phone": "695-213-8890x875",
+        "servicePhone": "800125062"
+    },
+    "birthday": "2016-21-03",
+    "ip": "168.234.31.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene those child bank ask. American reality religious. Provide build town enough movement structure situation.",
+        "bio": "Enough good pressure water. National movie appear early way suggest less.\nReflect scientist building. Phone clearly work system education."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
