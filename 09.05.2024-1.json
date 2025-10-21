@@ -1,0 +1,25 @@
+{
+    "name": "James Tran",
+    "age": 72,
+    "address": {
+        "street": "Jordan Via",
+        "city": "Port Henry",
+        "state": "Pennsylvania",
+        "zip": "31171"
+    },
+    "contact": {
+        "phone": "(896)260-4756",
+        "servicePhone": "800238388"
+    },
+    "birthday": "1953-21-03",
+    "ip": "76.125.170.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental management film conference idea friend worry. Various since on main agree another push paper.",
+        "bio": "Thought product do job prevent. Size to type pretty either.\nHelp onto marriage allow personal along. Eye reflect agency reduce. Remember trial high."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
