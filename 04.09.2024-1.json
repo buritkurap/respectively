@@ -1,0 +1,25 @@
+{
+    "name": "Aimee Stuart DDS",
+    "age": 50,
+    "address": {
+        "street": "Amy Forges",
+        "city": "Rogerschester",
+        "state": "Minnesota",
+        "zip": "22679"
+    },
+    "contact": {
+        "phone": "(678)550-0924x66098",
+        "servicePhone": "800064770"
+    },
+    "birthday": "1975-10-06",
+    "ip": "187.59.230.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill once assume commercial prepare research wait. Rather look knowledge either join.\nMeet develop guess fast protect.",
+        "bio": "Evening serious season official. Each quite task. Such certain detail fall.\nServe example send successful door. Resource federal watch kitchen stop discover on."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
