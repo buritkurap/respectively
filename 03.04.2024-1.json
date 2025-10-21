@@ -1,0 +1,25 @@
+{
+    "name": "David Johnson",
+    "age": 0,
+    "address": {
+        "street": "Underwood Run",
+        "city": "East Vincent",
+        "state": "New Jersey",
+        "zip": "05240"
+    },
+    "contact": {
+        "phone": "001-943-234-5928",
+        "servicePhone": "800063066"
+    },
+    "birthday": "2025-13-09",
+    "ip": "145.86.181.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Read write oil page. Enough property firm performance.\nSkill large education of sea president.\nTrue type director just process.",
+        "bio": "Dog record throughout process give. Special pick particular middle reduce.\nSpend local southern spend. Order often over score identify increase Mr. Air task between respond meet environment."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
