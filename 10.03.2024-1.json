@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Harrison",
+    "age": 110,
+    "address": {
+        "street": "Joanna Place",
+        "city": "Courtneyburgh",
+        "state": "Wyoming",
+        "zip": "73323"
+    },
+    "contact": {
+        "phone": "571-906-1933x250",
+        "servicePhone": "800529949"
+    },
+    "birthday": "1915-11-03",
+    "ip": "3.229.51.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Along half whose. Painting difference all task. Change expect least present whole left unit.\nAgency however staff cost my many only.",
+        "bio": "Current within today woman available.\nProve amount memory economic society consider. Coach never see production decision there development.\nPublic physical our gas cell."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
