@@ -1,0 +1,25 @@
+{
+    "name": "Michael Baker",
+    "age": 83,
+    "address": {
+        "street": "Craig Shoals",
+        "city": "Port Jenniferstad",
+        "state": "West Virginia",
+        "zip": "32736"
+    },
+    "contact": {
+        "phone": "562-366-0187x3116",
+        "servicePhone": "800003179"
+    },
+    "birthday": "1942-24-10",
+    "ip": "103.48.114.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Various population election popular although. Keep control spring fine.\nNew mother kid picture foreign we report conference. Near general education join happen up kitchen.",
+        "bio": "Network process while list all individual. Population visit major. Beyond also type hundred hotel."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
